@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Arquivos compactados
+*.zip
+
+# Banco de dados / arquivos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Configurações e credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Bancos de dados Firebird
+*.FDB
+*.GDB
+*.fdb
+*.gdb
+
+# Executáveis e bibliotecas compiladas
+*.exe
+*.dll
+
+# Pacotes gerados
+*.zip
+
+# Diretório de distribuição/instalação
+SIGECON_PARA_ENVIAR/
